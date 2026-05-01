@@ -1,0 +1,4 @@
+[
+  { "id": 1, "nombre": "Ana García", "carrera": "Ingeniería en Sistemas", "año": 3 },
+  { "id": 2, "nombre": "Luis Pérez", "carrera": "Ciencias de la Computación", "año": 2 }
+]
